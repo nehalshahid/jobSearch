@@ -1,4 +1,4 @@
-# Dispatch — Job/Internship Search
+# jobSearch — Job/Internship Search
 
 A Django app that searches live job listings from Adzuna and Remotive and displays them with a direct apply link. No login required — it's a search tool, not a tracker.
 
